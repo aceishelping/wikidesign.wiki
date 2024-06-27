@@ -49,9 +49,7 @@ brew cleanup</code></pre>
 
 <details><summary> <b> Otherwise refer too:</b> 🔧<a href="https://github.com"> <b>Common Errors</b> </a></summary>
 
-_Upon encountering errors, please refer to the Troubleshooting Page_
-
-</details>
+_Upon encountering errors, please refer to the Troubleshooting Page_ </details>
 
 
 
