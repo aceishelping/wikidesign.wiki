@@ -63,7 +63,10 @@ Run the command below to install the correct Python version using homebrew:
 <div>
 <pre><code> brew install python@3.11 </code><pre>
 </div>
+
+
 ***
+
 
 
 
