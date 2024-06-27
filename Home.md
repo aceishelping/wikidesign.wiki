@@ -60,7 +60,8 @@ _Upon encountering errors, please refer to the Troubleshooting Page_ </details>
 ### 🅱️ - Python is not installed
 Since python has either not been installed or been uninstalled. 
 Run the command below to install the correct Python version using homebrew:
- `brew install python@3.11`
+
+<pre><code> brew install python@3.11 </code><pre>
 ***
 
 
