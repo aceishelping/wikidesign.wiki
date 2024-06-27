@@ -25,8 +25,8 @@ _Install the required tools below_
 
 ***
 
-_### If python is already installed go to 🅰️_
-_### If not installed go to 🅱️  _
+### _If python is already installed start at 🅰️_
+### _If not installed start at 🅱️_
 
 
 ***
