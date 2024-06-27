@@ -23,8 +23,13 @@ _Install the required tools below_
 
 <br>
 
-## If python is already installed go to 🅰️
-## If not installed go to 🅱️  
+***
+
+_### If python is already installed go to 🅰️_
+_### If not installed go to 🅱️  _
+
+
+***
 
 ### 🅰️ - If you have Python already installed:
 #### 1. Before moving forward, verify if using Python Version 3.11: 
