@@ -44,7 +44,7 @@ python3 --version
 brew cleanup</code></pre>
 <p><i>If successfully deleted you should encounter a python unable to be located error</i><p>
 
-    </details>
+   </details>
 </div>
 
 <details><summary> <b> Otherwise refer too:</b> 🔧<a href="https://github.com"> <b>Common Errors</b> </a></summary>
