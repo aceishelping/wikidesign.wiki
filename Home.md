@@ -54,6 +54,7 @@ brew cleanup</code></pre>
 
 _Upon encountering errors, please refer to the Troubleshooting Page_ </details>
 
+<br><br>
 
 
 ### 🅱️ - Python is not installed
