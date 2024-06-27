@@ -24,6 +24,7 @@ _Install the required tools below_
 <br>
 
 ***
+# Step 1:
 
 ### 🅰️ - If you have Python already installed:
 #### 1. Before moving forward, verify if using Python Version 3.11: 
