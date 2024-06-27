@@ -25,12 +25,6 @@ _Install the required tools below_
 
 ***
 
-### _If python is already installed start at 🅰️_
-### _If not installed start at 🅱️_
-
-
-***
-
 ### 🅰️ - If you have Python already installed:
 #### 1. Before moving forward, verify if using Python Version 3.11: 
 ```bash
@@ -72,9 +66,8 @@ Run the command below to install the correct Python version using homebrew:
 <pre><code> brew install python@3.11 </code><pre>
 </div>
 
-
 ***
-
+# Step 2:
 
 
 
