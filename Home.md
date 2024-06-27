@@ -2,7 +2,7 @@
 
 ***
 
-<details><summary><a href="https://github.com">🔧 <b> Common Errors</b> </a></summary>
+<details><summary><a href="https://github.com/aceishelping/wikidesign/wiki/Common-Errors:">🔧 <b> Common Errors</b> </a></summary>
 
 _Upon encountering errors, please refer to the Troubleshooting Page_
 
@@ -52,7 +52,7 @@ brew cleanup</code></pre>
    </details>
 </div>
 
-<details><summary> <b> Otherwise refer too:</b> 🔧<a href="https://github.com"> <b>Common Errors</b> </a></summary>
+<details><summary> <b> Otherwise refer too:</b> 🔧<a href="https://github.com/aceishelping/wikidesign/wiki/Common-Errors:"> <b>Common Errors</b> </a></summary>
 
 _Upon encountering errors, please refer to the Troubleshooting Page_ </details>
 
