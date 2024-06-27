@@ -31,7 +31,8 @@ python3 --version
 homebrew list
 ```
 _You should expect to see: **Python 3.11.x** after executing all these commands_ 
-<i> If Python 3.11.x is indeed already installed move onwards in the guide and skip reinstallation step B  </i>
+<br>
+<i> If Python 3.11.x is indeed already installed move onwards in the guide and skip reinstallation step B. </i>
 
 #### 2. If python is not a version 3.11, it may cause issues. 
 One can remove their current version of Python (if installed with Homebrew):
