@@ -43,6 +43,7 @@ One can remove their current version of Python (if installed with Homebrew):
 python3 --version
 brew cleanup</code></pre>
 <p><i>If successfully deleted you should encounter a python unable to be located error</i><p>
+<i>Proceed to reinstallation in B </i>
 
    </details>
 </div>
