@@ -62,6 +62,7 @@ Since python has either not been installed or been uninstalled.
 Run the command below to install the correct Python version using homebrew:
 
 <pre><code> brew install python@3.11 </code><pre>
+
 ***
 
 
