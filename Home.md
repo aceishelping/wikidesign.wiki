@@ -22,8 +22,9 @@ _Install the required tools below_
 |Homebrew   | |[**MACOS: Download**](https://docs.brew.sh/Installation)<br>[**LINUX: Download**](https://docs.brew.sh/Installation)
 
 <br>
-## If python is already installed go to A 
-## If not installed go to B 
+
+## If python is already installed go to 🅰️
+## If not installed go to 🅱️  
 
 ### 🅰️ - If you have Python already installed:
 #### 1. Before moving forward, verify if using Python Version 3.11: 
